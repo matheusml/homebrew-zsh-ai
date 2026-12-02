@@ -1,8 +1,8 @@
 class ZshAi < Formula
   desc "Lightweight AI assistant for your terminal"
   homepage "https://github.com/matheusml/zsh-ai"
-  url "https://github.com/matheusml/zsh-ai/archive/refs/tags/v0.11.4.tar.gz"
-  sha256 "3aaaba7cbdfd11a0476fec194fdbc6415430ca2da5e846e62afb37e651556f0b"
+  url "https://github.com/matheusml/zsh-ai/archive/refs/tags/v0.11.5.tar.gz"
+  sha256 "8f972d7142df76eda4508d82092f979cb66dc3a273880994000e20c4ff226cdf"
   license "MIT"
 
   def install
